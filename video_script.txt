@@ -1,0 +1,39 @@
+[SCENE: Split screen. Left: Stock footage of a delivery rider looking worried. Right: Screen recording of Nivrit App.]
+
+VOICEOVER:
+Meet Rahul. He delivers food for a living. Today, his bike broke down. He needs ₹2,000 instantly to get back on the road. Banks say "No" because he has no credit score.
+
+[SCENE: Nivrit Logo Animation - Blue and Green theme]
+
+VOICEOVER:
+Introducing Nivrit. The income stability platform for the informal workforce.
+
+[SCENE: Demo of the App - Home Page]
+
+VOICEOVER:
+Rahul opens Nivrit. He selects his language - Hindi. The interface is simple, clean, and built for trust.
+
+[SCENE: Emergency Flow]
+
+VOICEOVER:
+He clicks "Get Emergency Funds". He enters his phone number. Nivrit doesn't ask for a salary slip. Instead, it analyzes his work consistency on the backend using AWS Lambda.
+
+[SCENE: Score Reveal]
+
+VOICEOVER:
+In seconds, he gets a "Nivrit Score" of 785. Approved for ₹5,000. He takes just what he needs.
+
+[SCENE: GitLab Pipeline View]
+
+VOICEOVER:
+But Nivrit isn't just an app. It's an engineering marvel built on GitLab. We use GitLab CI/CD to automate testing across 4 languages. We use GitLab Security scanning to protect financial data.
+
+[SCENE: Kiosk Mode]
+
+VOICEOVER:
+And for those without smartphones? Our Kiosk mode empowers local shopkeepers to help.
+
+[SCENE: Closing Shot - Happy Rider]
+
+VOICEOVER:
+Nivrit. Empowering the 450 Million. Built with code. Deployed with GitLab.

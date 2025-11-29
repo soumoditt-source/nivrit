@@ -1,0 +1,16 @@
+# Git Push Instructions
+
+# 1. Initialize Git
+git init
+
+# 2. Add all files
+git add .
+
+# 3. Commit
+git commit -m "Initial commit: Nivrit Prototype for GitLab Accelerator"
+
+# 4. Add Remote (Replace with your GitLab Repo URL)
+# git remote add origin https://gitlab.com/username/nivrit.git
+
+# 5. Push
+# git push -u origin main

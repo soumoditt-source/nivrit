@@ -1,0 +1,14 @@
+service: nivrit-scorer
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: ap-south-1
+
+functions:
+  score:
+    handler: handler.handler
+    events:
+      - http:
+          path: score
+          method: post

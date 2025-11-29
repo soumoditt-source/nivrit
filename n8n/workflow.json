@@ -1,0 +1,85 @@
+{
+    "nodes": [
+        {
+            "parameters": {
+                "path": "webhook",
+                "responseMode": "lastNode",
+                "options": {}
+            },
+            "name": "Webhook",
+            "type": "n8n-nodes-base.webhook",
+            "typeVersion": 1,
+            "position": [
+                460,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "url": "https://nivrit-api.herokuapp.com/api/score",
+                "method": "POST",
+                "jsonParameters": true,
+                "options": {},
+                "bodyParametersUi": {
+                    "parameter": [
+                        {
+                            "name": "phone",
+                            "value": "={{$node[\"Webhook\"].json[\"body\"][\"From\"]}}"
+                        }
+                    ]
+                }
+            },
+            "name": "Get Score",
+            "type": "n8n-nodes-base.httpRequest",
+            "typeVersion": 1,
+            "position": [
+                680,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "values": {
+                    "string": [
+                        {
+                            "name": "message",
+                            "value": "=Your Nivrit Score is {{$node[\"Get Score\"].json[\"score\"]}}. You are eligible for ₹{{$node[\"Get Score\"].json[\"recommendedAmount\"]}}."
+                        }
+                    ]
+                },
+                "options": {}
+            },
+            "name": "Format Response",
+            "type": "n8n-nodes-base.set",
+            "typeVersion": 1,
+            "position": [
+                900,
+                300
+            ]
+        }
+    ],
+    "connections": {
+        "Webhook": {
+            "main": [
+                [
+                    {
+                        "node": "Get Score",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Get Score": {
+            "main": [
+                [
+                    {
+                        "node": "Format Response",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    }
+}

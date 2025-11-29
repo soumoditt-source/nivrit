@@ -1,0 +1,26 @@
+{
+    "epics": [
+        {
+            "title": "MVP: Core and UX",
+            "description": "Frontend emergency flow, basic backend, kiosk integration"
+        },
+        {
+            "title": "DevOps & Security",
+            "description": "CI/CD, SAST, DAST, container registry, deploy"
+        }
+    ],
+    "issues": [
+        {
+            "title": "Frontend: Emergency modal",
+            "description": "Implement UI for emergency requests and connect to /api/score"
+        },
+        {
+            "title": "Backend: /api/score",
+            "description": "Implement scoring endpoint"
+        },
+        {
+            "title": "Kiosk: token flow",
+            "description": "Design kiosk confirm flow and API"
+        }
+    ]
+}

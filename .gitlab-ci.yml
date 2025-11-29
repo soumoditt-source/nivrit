@@ -1,0 +1,47 @@
+stages:
+  - setup
+  - test
+  - build
+  - scan
+  - deploy
+
+setup:
+  stage: setup
+  image: node:18
+  script:
+    - echo "Install step - note: set CI variables for production deploy"
+
+test:
+  stage: test
+  image: node:18
+  script:
+    - echo "Run unit tests (none included in demo)"; exit 0
+  allow_failure: true
+
+build:
+  stage: build
+  image: node:18
+  script:
+    - cd frontend
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - frontend/dist
+
+scan:
+  stage: scan
+  image: docker:20.10.16
+  services: 
+    - docker:20.10.16-dind
+  script:
+    - echo "SAST/DAST placeholder - enable in GitLab settings"
+  allow_failure: true
+
+deploy:
+  stage: deploy
+  image: node:18
+  script:
+    - echo "Mock deploy - set AWS credentials in CI/CD variables to automate real deploy"
+  only:
+    - main
